@@ -20,4 +20,4 @@ CADRE / 35 turns two camera-tracked L gestures into a rectangular selection. The
 
 The implementation is deliberately single-threaded. It has no growing frame queue and needs no coordination between capture and animation threads. Synchronous cold image decode can still add a short pause on the capture frame. The main loop and performance reports make this cost visible.
 
-See [ARCHITECTURE.md](ARCHITECTURE.md) for the pipeline and state diagrams and [PERFORMANCE_REPORT.md](PERFORMANCE_REPORT.md) for measured results.
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the pipeline and state diagrams and [PERFORMANCE_REPORT.md](validation/PERFORMANCE_REPORT.md) for measured results.

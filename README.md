@@ -8,9 +8,9 @@ A native Windows computer vision application that turns two-handed framing gestu
 
 [Interaction](#01--interaction) · [Engineering](#02--engineering) · [Install](#03--installation) · [Controls](#05--controls-and-configuration)
 
-| Physical preview | Recorded session | Automated verification |
-|---|---|---|
-| **29.82 FPS** at 1280 × 720 | **15 reveals**, zero presentation failures | **400 tests** and **16 subtests** passed |
+<!-- Place an authentic demonstration here after the footage is approved. -->
+
+**29.82 FPS** at 1280 × 720 in a physical camera session, with **15 reveals** and zero presentation failures.
 
 ## 01 / Interaction
 
@@ -22,7 +22,7 @@ A native Windows computer vision application that turns two-handed framing gestu
 2. **Hold.** Keep a supported composition steady for **1.5 seconds**. Progress fills the lower edge.
 3. **Reveal.** An image dissolves into the captured rectangle over **200 ms**. Release your hands before framing again. The artwork stays put.
 
-[Demonstration plan](DEMO_GUIDE.md) · [Visual specification](VISUAL_SPEC.md)
+[Visual specification](docs/specifications/VISUAL_SPEC.md)
 
 ## 02 / Engineering
 
@@ -43,7 +43,7 @@ flowchart LR
 
 Cold artwork preparation averaged **36.118 ms** in the physical run. Its slowest preparation took **172.980 ms**. Capture and startup can produce occasional latency spikes. The physical run lasted about 2 minutes 40 seconds. The recorded FPS measures application throughput.
 
-[Architecture](ARCHITECTURE.md) · [Performance](PERFORMANCE_REPORT.md) · [Validation](FINAL_VALIDATION_REPORT.md)
+[Architecture](docs/ARCHITECTURE.md) · [Performance](docs/validation/PERFORMANCE_REPORT.md) · [Documentation](docs/README.md)
 
 ## 03 / Installation
 
@@ -103,8 +103,10 @@ The default requests camera 0 at 1280 × 720 and 30 FPS. The camera negotiates t
 & $python main.py --check
 ```
 
-Tests use generated fixtures and simulated camera activity. Both hands need to be visible. Poor lighting, motion blur, and occlusion can interrupt a hold. Captures support square and portrait compositions. Physical endurance over ten minutes and physical cache eviction remain unverified.
+The local baseline is **400 tests and 16 subtests**. Tests use generated fixtures and simulated camera activity. The [Windows workflow](.github/workflows/windows.yml) is configured for the same checks. Hosted CI has yet to run.
+
+Both hands need to be visible. Poor lighting, motion blur, and occlusion can interrupt a hold. Captures support square and portrait compositions. Physical endurance over ten minutes and physical cache eviction remain unverified.
 
 ## 07 / License and attribution
 
-Original project materials are available under the [MIT license](LICENSE). Dependencies, the separately obtained MediaPipe model, and user-supplied artwork have their own terms. [Third-party notices](THIRD_PARTY_NOTICES.md) · [Release notes](RELEASE_NOTES.md)
+Original project materials are available under the [MIT license](LICENSE). Dependencies, the separately obtained MediaPipe model, and user-supplied artwork have their own terms. [Third-party notices](THIRD_PARTY_NOTICES.md) · [Release notes](docs/releases/RELEASE_NOTES.md)

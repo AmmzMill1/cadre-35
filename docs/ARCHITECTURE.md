@@ -72,4 +72,4 @@ The prepared snapshot is contained proportionally in the capture rectangle. The 
 - The preview has no capture frame queue or per-frame image writes. Camera and display delays may exist outside the application.
 - Capture preparation is synchronous. A cold decode can make the capture frame slower than the typical preview frame.
 - Optional profiling keeps bounded sample windows plus aggregate measurements. Diagnostic text uses bounded sprite caches.
-- Runtime requires the saved model. A fresh source folder can start with no personal or archived artwork directory. See the [installation and testing commands](README.md).
+- Runtime requires the saved model. A fresh source folder can start with no personal or archived artwork directory. See the [installation and testing commands](../README.md).

@@ -11,4 +11,4 @@ The importer accepts JPEG, PNG, and WebP. It records source and prepared hashes,
 
 Candidate ranking uses closest aspect ratio with recent-history preferences. The image is contained in the locked capture area, preserving proportions and avoiding crop. A failed candidate attempts another image in the same family. The prior lock persists if preparation fails.
 
-The public source carries catalog metadata for archived tests. Personal artwork, archived images, and indexed local artwork are excluded. Users supply content and are responsible for its use. [Setup and import](README.md#04--bring-your-artwork) · [Attribution](THIRD_PARTY_NOTICES.md)
+The public source carries catalog metadata for archived tests. Personal artwork, archived images, and indexed local artwork are excluded. Users supply content and are responsible for its use. [Setup and import](../../README.md#04--bring-your-artwork) · [Attribution](../../THIRD_PARTY_NOTICES.md)
