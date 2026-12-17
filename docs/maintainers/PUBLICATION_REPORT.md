@@ -1,6 +1,6 @@
 # CADRE / 35 publication checklist
 
-Version 1.0.0 is feature-frozen. Repository creation, visibility changes, pushing, tagging for release, and publication require separate authorization.
+Version 1.0.0 is feature-frozen. The source repository is public. Pushing the documentation update, creating the release tag, and publishing v1.0.0 remain separate steps.
 
 ## Recommended GitHub settings
 
@@ -15,7 +15,7 @@ Version 1.0.0 is feature-frozen. Repository creation, visibility changes, pushin
 | Discussions | Keep off for the initial release |
 | Release tag and title | `v1.0.0` and **CADRE / 35 v1.0.0** |
 | Release notes | [Version 1.0.0](../releases/RELEASE_NOTES.md) |
-| Visibility | Public after approval |
+| Visibility | Public |
 
 ## Source archive
 
@@ -39,7 +39,6 @@ The root retains orientation, licensing, contributing, change history, dependenc
 - [x] Visual identity approved. Hero, social preview, wordmarks, and interaction illustration retained.
 - [x] MIT license and the approved GitHub noreply identity retained.
 - [x] Local regression suite, dependency integrity, startup check, documentation links, and repository privacy reviewed. See [validation](../validation/FINAL_VALIDATION_REPORT.md).
-- [x] Minimal [Windows CI](../../.github/workflows/windows.yml) configured.
-- [ ] Verify a fresh network-backed installation and the first hosted CI run after authorization.
+- [x] First [GitHub-hosted Windows CI run](../validation/FINAL_VALIDATION_REPORT.md#first-github-hosted-windows-run) passed, including locked dependency installation, fixture generation, 400 tests and 16 subtests, and dependency and startup checks.
 - [ ] Review the curated README and final tree.
-- [ ] Authorize repository creation, pushing, and release publication separately.
+- [ ] Authorize the documentation push, release tag, and release publication separately.

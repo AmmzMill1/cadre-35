@@ -8,4 +8,6 @@ Square frames reveal album artwork. Portrait frames reveal movie or television a
 
 The owner approved the physical interaction. The recorded 159.85-second physical profile averaged 29.82 display FPS at 1280 × 720 and completed 15 presentations with zero failures. [Performance and limitations](../validation/PERFORMANCE_REPORT.md)
 
-The source is [MIT licensed](../../LICENSE). Install the public dependencies and acquire the model separately using the README instructions. See the [validation report](../validation/FINAL_VALIDATION_REPORT.md) for local checks and remaining limits.
+The first GitHub-hosted Windows CI run passed on `7c6e6dad941b3afaec61c177ed91af239b8cc2a7`. Locked dependency installation, fixture generation, and dependency and startup checks passed. Pytest completed **400 tests and 16 subtests with zero failures in 11.46 seconds**. The job took **1 minute 42 seconds**.
+
+The source is [MIT licensed](../../LICENSE). Install the public dependencies and acquire the model separately using the README instructions. See the [validation report](../validation/FINAL_VALIDATION_REPORT.md) for local and hosted checks and remaining limits.

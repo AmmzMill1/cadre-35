@@ -101,7 +101,7 @@ The default requests camera 0 at 1280 × 720 and 30 FPS. The camera negotiates t
 & $python main.py --check
 ```
 
-The local baseline is **400 tests and 16 subtests**. Tests use generated fixtures and simulated camera activity. The [Windows workflow](.github/workflows/windows.yml) is configured for the same checks. Hosted CI has yet to run.
+The first GitHub-hosted run of the [Windows workflow](.github/workflows/windows.yml) passed **400 tests and 16 subtests with zero failures**. Tests use generated fixtures and simulated camera activity. See the [validation report](docs/validation/FINAL_VALIDATION_REPORT.md#first-github-hosted-windows-run) for timings and checks.
 
 Both hands need to be visible. Poor lighting, motion blur, and occlusion can interrupt a hold. Captures support square and portrait compositions. Physical endurance over ten minutes and physical cache eviction remain unverified.
 

@@ -15,4 +15,6 @@ The provider-era commands in `tools/download_artwork.py`, `tools/expand_artwork.
 
 The [Windows workflow](../../.github/workflows/windows.yml) uses CPython 3.12.5 x64 and creates the repository-local virtual environment expected by the test suite. It installs the lockfile, generates fixtures, runs pytest, checks installed dependencies, and invokes the startup check. The workflow has read-only repository access and disables checkout credential persistence. It uses public package downloads and generated fixtures. The model download and physical webcam runs are separate from CI.
 
-The offline portion of the workflow passed in an isolated export seeded with the existing locked dependencies. The export used generated fixtures and contained no model or personal artwork. A fresh locked dependency download could not complete in the restricted environment. Hosted execution remains unverified.
+The first GitHub-hosted run passed locked dependency installation, fixture generation, 400 tests and 16 subtests, and dependency and startup checks. See the [hosted run record](../validation/FINAL_VALIDATION_REPORT.md#first-github-hosted-windows-run).
+
+Earlier local verification used an isolated export seeded with the locked dependencies. That export used generated fixtures and contained no model or personal artwork. The restricted local environment could not complete a fresh dependency download during that run.
