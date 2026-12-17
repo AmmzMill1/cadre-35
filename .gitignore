@@ -1,0 +1,27 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+/logs/
+/assets/artwork/
+/assets/artwork_review/
+/assets/.artwork.lock
+/assets/models/*.task
+/album-cover-permissions.local.json
+# Private originals, review files and Personal Artwork Library.
+/manual_artwork/
+/assets/artwork_manifest.json
+/ARTWORK_ACQUISITION_REPORT.md
+/artwork_review.md
+/COV_ALBUM_SEARCH.md
+/.vscode/
+/.idea/
+/.agents/
+/.codex/
+/.aws/
+/dist/
+*.local.json
+*.tmp
+/assets/placeholders/

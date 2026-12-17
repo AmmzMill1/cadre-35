@@ -1,0 +1,7 @@
+# MediaPipe requires this GUI-capable OpenCV distribution, which provides cv2.
+opencv-contrib-python==5.1.0.95
+mediapipe==1.4.0
+numpy==2.5.5
+Pillow==13.0.0
+requests==2.34.2
+python-dotenv==1.2.4

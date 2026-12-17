@@ -1,0 +1,30 @@
+* text=auto eol=lf
+/manual_artwork export-ignore
+/.env export-ignore
+/.env.* export-ignore
+/.env.example -export-ignore
+/.venv export-ignore
+/logs export-ignore
+/assets/artwork export-ignore
+/assets/artwork_review export-ignore
+/assets/artwork_manifest.json export-ignore
+/assets/.artwork.lock export-ignore
+/assets/models export-ignore
+/ARTWORK_ACQUISITION_REPORT.md export-ignore
+/artwork_review.md export-ignore
+/COV_ALBUM_SEARCH.md export-ignore
+/.vscode export-ignore
+/.idea export-ignore
+/.agents export-ignore
+/.codex export-ignore
+/.aws export-ignore
+/dist export-ignore
+*.local.json export-ignore
+*.pyc export-ignore
+*.tmp export-ignore
+__pycache__ export-ignore
+.pytest_cache export-ignore
+/assets/placeholders export-ignore
+*.md text eol=lf
+*.svg text eol=lf
+*.png binary

@@ -1,0 +1,31 @@
+# Validated Windows x86-64 / CPython 3.12.5 development environment.
+# Direct and transitive dependencies from pip freeze. Bundled installer: pip 24.2.
+absl-py==2.5.1
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+colorama==0.4.6
+contourpy==1.4.0
+cycler==0.12.1
+flatbuffers==25.12.19
+fonttools==4.69.1
+idna==3.22
+iniconfig==2.3.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+mediapipe==1.4.0
+numpy==2.5.5
+opencv-contrib-python==5.1.0.95
+packaging==26.4
+pillow==13.0.0
+pluggy==1.7.0
+pycparser==3.12
+Pygments==2.21.0
+pyparsing==3.3.3
+pytest==9.2.0
+python-dateutil==4.0.0
+python-dotenv==1.2.4
+requests==2.34.2
+sounddevice==0.5.6
+tzdata==2026.6
+urllib3==2.8.0
