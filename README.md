@@ -8,8 +8,6 @@ A native Windows computer vision application that turns two-handed framing gestu
 
 [Interaction](#01--interaction) · [Engineering](#02--engineering) · [Install](#03--installation) · [Controls](#05--controls-and-configuration)
 
-<!-- Place an authentic demonstration here after the footage is approved. -->
-
 **29.82 FPS** at 1280 × 720 in a physical camera session, with **15 reveals** and zero presentation failures.
 
 ## 01 / Interaction
@@ -80,7 +78,7 @@ New-Item -ItemType Directory -Force -Path .\manual_artwork\albums, .\manual_artw
 & $python main.py
 ```
 
-Personal artwork and indexes are excluded from the source package. Keep `manual_artwork/` private and use imagery you have permission to display in public demonstrations.
+Personal artwork and indexes are excluded from the source package. Keep `manual_artwork/` private.
 
 ## 05 / Controls and configuration
 

@@ -29,7 +29,7 @@ After authorization, tag the reviewed commit and use its GitHub-generated source
 | Artwork, gesture, and visual specifications at root | `docs/specifications/` |
 | Performance and validation reports at root | `docs/validation/` |
 | Release notes at root | `docs/releases/` |
-| Publication, portfolio, and demonstration planning at root | `docs/maintainers/` |
+| Publication and portfolio planning at root | `docs/maintainers/` |
 | Visuals in `docs/assets/` | Same location and approved binary and SVG assets |
 
 The root retains orientation, licensing, contributing, change history, dependency manifests, entry points, and the catalog fixture. The application, tests, tools, dependencies, license, and visual assets retain their original contents.
@@ -42,5 +42,4 @@ The root retains orientation, licensing, contributing, change history, dependenc
 - [x] Minimal [Windows CI](../../.github/workflows/windows.yml) configured.
 - [ ] Verify a fresh network-backed installation and the first hosted CI run after authorization.
 - [ ] Review the curated README and final tree.
-- [ ] Approve footage and distribution rights before adding a demonstration.
 - [ ] Authorize repository creation, pushing, and release publication separately.

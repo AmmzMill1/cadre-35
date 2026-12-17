@@ -3,7 +3,6 @@
 | Topic | Guide |
 |---|---|
 | Publication | [Repository metadata, source archive and release checklist](PUBLICATION_REPORT.md) |
-| Demonstration | [Shot list, capture plan and asset guidance](DEMO_GUIDE.md) |
 | Portfolio | [Project summary and talking points](PORTFOLIO.md) |
 
 ## Artwork tools
